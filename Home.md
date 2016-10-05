@@ -1,1 +1,2 @@
-Welcome to the Jal.Factory wiki!
+# Jal.Factory
+Just another library to implement the factory method pattern
